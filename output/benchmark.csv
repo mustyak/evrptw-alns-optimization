@@ -1,0 +1,5 @@
+﻿method,is_feasible,num_vehicles,total_distance_km,total_energy_kwh,total_station_visits,total_co2_kg,total_cost_tl,cost_savings_vs_diesel_pct,co2_savings_vs_diesel_pct,tw_compliance_pct
+Dizel Clarke-Wright + 2-opt,True,7,334.66,0,0,274.42,13472.26,0.0,0.0,100.0
+Elektrikli Nearest Neighbor,True,7,578.08,443.88,3,155.36,12087.57,10.28,43.39,100.0
+Elektrikli GA (sabit rota üyeliği),True,7,574.61,440.77,3,154.27,12045.07,10.59,43.78,100.0
+Elektrikli hibrit ALNS + şarj sadeleştirme,True,6,338.81,273.8,1,95.83,8647.2,35.81,65.08,100.0
